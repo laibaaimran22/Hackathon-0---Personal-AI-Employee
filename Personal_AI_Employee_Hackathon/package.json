@@ -1,0 +1,18 @@
+{
+  "name": "personal_ai_employee_hackathon",
+  "version": "1.0.0",
+  "description": "This project implements a tiered AI employee system with increasing levels of automation and capability.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "axios": "^1.13.5",
+    "xmlrpc": "^1.3.2"
+  }
+}

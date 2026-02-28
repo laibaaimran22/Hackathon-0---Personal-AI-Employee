@@ -1,0 +1,31 @@
+# Gold Tier Requirements
+# Python packages for Odoo, Social Media, and Docker integration
+
+# Core dependencies
+requests>=2.32.5
+python-dotenv>=1.2.1
+
+# Docker integration
+docker>=7.1.0
+
+# Social Media APIs
+facebook-business>=24.0.1
+tweepy>=4.16.0
+
+# XML-RPC for Odoo (built into Python standard library)
+# xmlrpc.client - no installation needed
+
+# MCP Server (Node.js - see package.json)
+# @modelcontextprotocol/sdk
+# axios
+# xmlrpc
+
+# Additional Gold Tier packages (optional)
+# odoo-xmlrpc - Not available on PyPI, use xmlrpc.client instead
+# For Odoo integration, use direct XML-RPC calls
+
+# Installation commands:
+# pip install -r requirements_gold.txt
+# npm install @modelcontextprotocol/sdk axios xmlrpc
+# docker pull odoo:19
+# docker pull postgres:15

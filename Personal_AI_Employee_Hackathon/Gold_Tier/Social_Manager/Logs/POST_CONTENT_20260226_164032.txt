@@ -1,0 +1,43 @@
+======================================================================
+LINKEDIN POST - COPY THIS CONTENT
+======================================================================
+
+# AI Project Launch
+
+**Platform**: Linkedin
+**Generated**: 2026-02-26 16:38:54
+**Status**: Pending Human Approval
+
+---
+
+🚀 Excited to announce my latest AI project!
+
+I've built a fully autonomous AI Employee system that:
+✅ Auto-processes files and tasks
+✅ Auto-posts to social media
+✅ Auto-generates CEO briefings
+✅ Works 24/7 without manual intervention
+
+Built with Python, Playwright, and Claude AI.
+
+#AI #Automation #Python #MachineLearning #Innovation
+
+---
+
+## Instructions for Human Reviewer
+
+1. Review the content above
+2. If approved, move this file to `Approved/` folder
+3. If rejected, delete or edit and save
+4. AI will auto-post once approved!
+
+**AI Social Media Manager v2**
+
+======================================================================
+INSTRUCTIONS:
+1. Open: https://www.linkedin.com/feed/
+2. Click 'Start a post'
+3. Paste content above
+4. Click 'Post'
+5. Move file to Done/ folder
+======================================================================

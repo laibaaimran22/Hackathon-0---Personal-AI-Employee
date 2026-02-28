@@ -1,0 +1,44 @@
+======================================================================
+LINKEDIN POST - COPY THIS CONTENT
+======================================================================
+
+# Learning Journey
+
+**Platform**: Linkedin
+**Generated**: 2026-02-26 15:38:56
+**Status**: Pending Human Approval
+
+---
+
+📚 My AI learning journey has been incredible!
+
+From zero to building autonomous AI agents in just weeks. Key learnings:
+
+1. Start small, iterate fast
+2. Human-in-the-loop is crucial
+3. Testing is everything
+4. Community support matters
+
+What's your AI learning story?
+
+#Learning #AI #GrowthMindset #Tech #Career
+
+---
+
+## Instructions for Human Reviewer
+
+1. Review the content above
+2. If approved, move this file to `Approved/` folder
+3. If rejected, delete or edit and save
+4. AI will auto-post once approved!
+
+**AI Social Media Manager v2**
+
+======================================================================
+INSTRUCTIONS:
+1. Open: https://www.linkedin.com/feed/
+2. Click 'Start a post'
+3. Paste content above
+4. Click 'Post'
+5. Move file to Done/ folder
+======================================================================

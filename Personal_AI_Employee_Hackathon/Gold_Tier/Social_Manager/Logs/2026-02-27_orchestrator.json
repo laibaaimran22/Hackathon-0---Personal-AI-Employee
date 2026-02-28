@@ -1,0 +1,202 @@
+{
+  "started_at": "2026-02-27T15:14:05.956589",
+  "events": [
+    {
+      "timestamp": "2026-02-27T15:50:49.826678",
+      "event": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T15:53:21.349141",
+      "event": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T15:54:02.072952",
+      "event": "post",
+      "file": "20260227_154503_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T15:57:31.246200",
+      "event": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T15:59:56.731148",
+      "event": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:02:43.554879",
+      "event": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:05:32.489374",
+      "event": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:08:02.887448",
+      "event": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:14:40.093658",
+      "event": "post",
+      "file": "20260226_170409_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:15:32.840672",
+      "event": "post",
+      "file": "20260226_171736_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:17:58.586049",
+      "event": "post",
+      "file": "20260226_172530_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:19:38.457726",
+      "event": "post",
+      "file": "20260226_173140_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:21:28.063661",
+      "event": "post",
+      "file": "20260226_173854_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:22:52.443002",
+      "event": "post",
+      "file": "20260226_175743_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:23:50.735065",
+      "event": "post",
+      "file": "20260226_181635_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:25:34.759298",
+      "event": "post",
+      "file": "20260227_154503_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T16:26:51.609196",
+      "event": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T17:48:00.210979",
+      "event": "post",
+      "file": "20260227_174716_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T18:00:19.115966",
+      "event": "post",
+      "file": "20260227_175905_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T18:00:19.264367",
+      "event": "process",
+      "file": "20260227_175905_linkedin_post.md",
+      "status": "error",
+      "details": {
+        "error": "[WinError 2] The system cannot find the file specified"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T18:07:07.886919",
+      "event": "post",
+      "file": "20260227_180632_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    }
+  ]
+}

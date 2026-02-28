@@ -1,0 +1,53 @@
+{
+  "date": "2026-02-25",
+  "started": "2026-02-25T17:25:13.332046",
+  "actions": [
+    {
+      "timestamp": "2026-02-25T19:22:17.218313",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T19:22:27.364603",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T19:22:39.582422",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T19:22:39.607896",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    }
+  ],
+  "statistics": {
+    "started": "2026-02-25T19:21:47.914723",
+    "posts_attempted": 1,
+    "posts_successful": 0,
+    "posts_failed": 3,
+    "files_processed": []
+  }
+}

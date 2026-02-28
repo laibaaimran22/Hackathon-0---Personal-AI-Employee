@@ -1,0 +1,1434 @@
+{
+  "date": "2026-02-26",
+  "started": "2026-02-26T14:41:36.129905",
+  "actions": [
+    {
+      "timestamp": "2026-02-26T14:42:12.287054",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T14:42:52.722376",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T14:43:33.153112",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T14:43:33.209476",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:11:16.143324",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:11:39.062933",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:11:57.668444",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:11:57.693148",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:12:16.198242",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:12:37.002107",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:13:12.403071",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:13:12.431216",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:13.102890",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:15.838746",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:18.173662",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:20.997115",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:23.234370",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:23.501315",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:23.608103",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:26.472885",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:26.502248",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:27.248904",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:28.698295",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:33.454948",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:33.877613",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:33.905792",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:34.165231",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:38.636622",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:38.684624",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:39.072351",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:39.251564",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:44.504206",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:44.539472",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:45.375409",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:52.371303",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T15:39:52.706960",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:41.276898",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:46.723620",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:47.312398",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:52.921563",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:53.107116",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:53.220360",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:54.208736",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:58.317997",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:58.352517",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:25:58.503036",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:00.416547",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:03.606659",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:07.857855",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:08.113692",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:09.173811",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:09.210463",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:12.097422",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:12.485186",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:18.526565",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:22.623035",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:24.190020",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:24.439029",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:25.026407",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:28.682115",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:28.858160",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:30.471918",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:35.804927",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:35.866998",
+      "action": "max_retries",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:36.078584",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:36.239468",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:41.151951",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:41.457506",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:41.496828",
+      "action": "max_retries",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:41.740276",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:46.325014",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:46.877842",
+      "action": "max_retries",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:26:51.412941",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:27:01.850437",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:27:02.160043",
+      "action": "max_retries",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:30:29.178922",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:32:20.217240",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:27.718451",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:27.938083",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:28.094497",
+      "action": "read",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "reason": "Could not read file"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:28.163396",
+      "action": "read",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "reason": "Could not read file"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:28.368314",
+      "action": "read",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "reason": "Could not read file"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:34:28.516076",
+      "action": "read",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "reason": "Could not read file"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:20.629889",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:22.383081",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:25.778990",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:28.876313",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:30.837852",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:30.867009",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:30.928325",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:34.767380",
+      "action": "post",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:35.113336",
+      "action": "max_retries",
+      "file": "20260225_175247_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:36.030751",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:36.265598",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:41.484822",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:41.541565",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:42.043984",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:44.024310",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:47.148874",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:50.671389",
+      "action": "post",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:50.764369",
+      "action": "max_retries",
+      "file": "20260226_150826_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:51.482818",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:55.640893",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:55.704994",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:55.952167",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:39:59.625004",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:01.355910",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:05.052368",
+      "action": "post",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:05.089785",
+      "action": "max_retries",
+      "file": "20260226_153856_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:05.827009",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:06.656373",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:07.049999",
+      "action": "max_retries",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:07.983060",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:13.048528",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:13.599023",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:18.840523",
+      "action": "post",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:19.002849",
+      "action": "max_retries",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:19.162570",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:19.986238",
+      "action": "post",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:20.127096",
+      "action": "max_retries",
+      "file": "20260226_160444_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:20.268106",
+      "action": "read",
+      "file": "20260226_162436_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "reason": "Could not read file"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:20.453210",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:24.347841",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:27.231387",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:29.621554",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:33.957812",
+      "action": "max_retries",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:34.598874",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:34.974137",
+      "action": "post",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:35.456687",
+      "action": "max_retries",
+      "file": "20260226_163854_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:36.642181",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:39.836692",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:45.251579",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Executor returned False"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:47.484225",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:48.997324",
+      "action": "max_retries",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:54.896905",
+      "action": "post",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "platform": "linkedin",
+        "reason": "Posting failed"
+      }
+    },
+    {
+      "timestamp": "2026-02-26T16:40:55.006436",
+      "action": "max_retries",
+      "file": "20260226_163855_linkedin_post.md",
+      "result": "error",
+      "details": {
+        "attempts": 3,
+        "action": "moved_back_to_pending"
+      }
+    }
+  ],
+  "statistics": {
+    "started": "2026-02-26T15:36:06.741288",
+    "posts_attempted": 15,
+    "posts_successful": 0,
+    "posts_failed": 42,
+    "files_processed": [
+      {
+        "filename": "20260225_175247_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T15:39:26.561646"
+      },
+      {
+        "filename": "20260226_150826_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T15:39:38.711219"
+      },
+      {
+        "filename": "20260226_153856_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T15:39:52.778570"
+      },
+      {
+        "filename": "20260225_175247_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:25:53.283328"
+      },
+      {
+        "filename": "20260226_150826_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:26:08.144016"
+      },
+      {
+        "filename": "20260226_153856_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:26:29.043745"
+      },
+      {
+        "filename": "20260226_160444_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:26:41.538430"
+      },
+      {
+        "filename": "20260226_162436_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:27:02.346777"
+      },
+      {
+        "filename": "20260225_175247_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:39:35.162302"
+      },
+      {
+        "filename": "20260226_150826_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:39:50.805384"
+      },
+      {
+        "filename": "20260226_153856_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:40:05.156724"
+      },
+      {
+        "filename": "20260226_160444_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:40:20.267774"
+      },
+      {
+        "filename": "20260226_163854_linkedin_post.md",
+        "status": "failed_max_retries",
+        "timestamp": "2026-02-26T16:40:35.606143"
+      }
+    ]
+  }
+}

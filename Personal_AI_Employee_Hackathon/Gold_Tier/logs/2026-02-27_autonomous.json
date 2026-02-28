@@ -1,0 +1,88 @@
+{
+  "date": "2026-02-27",
+  "started": "2026-02-27T14:52:59.582547",
+  "actions": [
+    {
+      "timestamp": "2026-02-27T15:43:48.439767",
+      "action": "process",
+      "status": "error",
+      "file": "smoke_20260227_154307_linkedin.md",
+      "details": {
+        "error": "[WinError 2] The system cannot find the file specified"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T15:45:03.492736",
+      "action": "cycle",
+      "status": "error",
+      "file": "system",
+      "details": {
+        "error": "'routed_to_social'"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T17:46:16.761800",
+      "action": "queue_approval",
+      "status": "pending",
+      "file": "final_smoke_20260227_174611_linkedin.md",
+      "details": {
+        "reason": "linkedin_post"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T17:47:16.929592",
+      "action": "route_social",
+      "status": "success",
+      "file": "final_smoke_20260227_174611_linkedin.md",
+      "details": {
+        "routed_file": "20260227_174716_linkedin_post.md"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T17:58:35.187683",
+      "action": "queue_approval",
+      "status": "pending",
+      "file": "smoke_20260227_175826_linkedin.md",
+      "details": {
+        "reason": "linkedin_post"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T17:59:05.368374",
+      "action": "route_social",
+      "status": "success",
+      "file": "smoke_20260227_175826_linkedin.md",
+      "details": {
+        "routed_file": "20260227_175905_linkedin_post.md"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T18:06:17.621896",
+      "action": "queue_approval",
+      "status": "pending",
+      "file": "smoke2_20260227_180602_linkedin.md",
+      "details": {
+        "reason": "linkedin_post"
+      }
+    },
+    {
+      "timestamp": "2026-02-27T18:06:32.709519",
+      "action": "route_social",
+      "status": "success",
+      "file": "smoke2_20260227_180602_linkedin.md",
+      "details": {
+        "routed_file": "20260227_180632_linkedin_post.md"
+      }
+    }
+  ],
+  "summary": {
+    "files_processed": 0,
+    "posts_made": 0,
+    "approvals_pending": 0,
+    "errors": 2,
+    "processed": 0,
+    "queued_for_approval": 3,
+    "routed_to_social": 3
+  },
+  "started_at": "2026-02-27T16:01:13.278145"
+}

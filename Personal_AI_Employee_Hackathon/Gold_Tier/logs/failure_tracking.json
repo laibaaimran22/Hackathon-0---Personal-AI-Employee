@@ -1,0 +1,73 @@
+{
+  "failures": {
+    "invoice_processing": {
+      "count": 1,
+      "errors": [
+        {
+          "error": "Odoo connection timeout",
+          "timestamp": "2026-02-20T15:06:25.356703",
+          "context": {
+            "invoice_id": "INV-001",
+            "amount": 5000
+          }
+        }
+      ],
+      "first_failure": "2026-02-20T15:06:25.356685",
+      "last_failure": "2026-02-20T15:06:25.356699"
+    },
+    "test_task": {
+      "count": 1,
+      "errors": [
+        {
+          "error": "Test error 1",
+          "timestamp": "2026-02-20T15:52:48.714480",
+          "context": {
+            "test": true
+          }
+        }
+      ],
+      "first_failure": "2026-02-20T15:52:48.714408",
+      "last_failure": "2026-02-20T15:52:48.714466"
+    },
+    "demo_task": {
+      "count": 0,
+      "errors": [
+        {
+          "error": "Error 1",
+          "timestamp": "2026-02-20T16:41:03.706964",
+          "context": {
+            "step": 1
+          }
+        },
+        {
+          "error": "Error 2",
+          "timestamp": "2026-02-20T16:41:03.708020",
+          "context": {
+            "step": 2
+          }
+        },
+        {
+          "error": "Error 3",
+          "timestamp": "2026-02-20T16:41:03.709212",
+          "context": {
+            "step": 3
+          }
+        }
+      ],
+      "first_failure": "2026-02-20T16:41:03.706925",
+      "last_failure": "2026-02-20T16:41:03.709194"
+    }
+  },
+  "skills_generated": [
+    {
+      "task_type": "demo_task",
+      "skill_file": "auto_demo_task.md",
+      "generated_at": "2026-02-20T16:41:04.255191",
+      "failure_count": 3,
+      "error_patterns": [
+        "processing_errors"
+      ]
+    }
+  ],
+  "last_updated": "2026-02-20T16:41:04.255227"
+}
