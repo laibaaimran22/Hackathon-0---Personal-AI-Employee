@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-03-01T15:55:45.614816",
+  "actions": [
+    {
+      "timestamp": "2026-03-01T15:55:45.637666",
+      "action": "approved_non_social",
+      "status": "success",
+      "file": "silver_manual_approval_demo.md",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-03-01T15:55:45.657905",
+      "action": "approved_non_social",
+      "status": "success",
+      "file": "silver_video_demo.md",
+      "details": {}
+    }
+  ],
+  "summary": {
+    "processed": 2,
+    "queued_for_approval": 0,
+    "routed_to_social": 0,
+    "errors": 0
+  }
+}

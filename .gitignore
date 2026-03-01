@@ -6,6 +6,11 @@ __pycache__/
 # Environment variables
 .env
 
+# Secrets and tokens
+token.json
+*.pem
+*.key
+
 # IDE
 .vscode/
 .idea/

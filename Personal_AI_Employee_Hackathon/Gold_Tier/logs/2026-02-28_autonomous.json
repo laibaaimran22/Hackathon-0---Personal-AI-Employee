@@ -1,0 +1,74 @@
+{
+  "started_at": "2026-02-28T14:55:33.770365",
+  "actions": [
+    {
+      "timestamp": "2026-02-28T14:55:34.361317",
+      "action": "auto_process",
+      "status": "success",
+      "file": "email_8329.md",
+      "details": {
+        "reason": "default_flow"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T15:12:39.375261",
+      "action": "queue_approval",
+      "status": "pending",
+      "file": "+video_demo_20260228_151236_linkedin.md",
+      "details": {
+        "reason": "linkedin_post"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T15:18:25.338969",
+      "action": "route_social",
+      "status": "success",
+      "file": "+video_demo_20260228_151236_linkedin.md",
+      "details": {
+        "routed_file": "20260228_151825_linkedin_post.md"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T15:36:05.561433",
+      "action": "auto_process",
+      "status": "success",
+      "file": "demo_test.md",
+      "details": {
+        "reason": "default_flow"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T16:04:54.112210",
+      "action": "auto_process",
+      "status": "success",
+      "file": "bronze_demo.md",
+      "details": {
+        "reason": "default_flow"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T16:29:42.999990",
+      "action": "queue_approval",
+      "status": "pending",
+      "file": "video_demo_linkedin.md",
+      "details": {
+        "reason": "linkedin_post"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T16:49:15.630856",
+      "action": "route_social",
+      "status": "success",
+      "file": "video_demo_linkedin.md",
+      "details": {
+        "routed_file": "20260228_164915_linkedin_post.md"
+      }
+    }
+  ],
+  "summary": {
+    "processed": 3,
+    "queued_for_approval": 2,
+    "routed_to_social": 2,
+    "errors": 0
+  }
+}

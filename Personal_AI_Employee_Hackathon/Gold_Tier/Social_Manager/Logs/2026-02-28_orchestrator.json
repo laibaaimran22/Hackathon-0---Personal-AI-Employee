@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-02-28T15:02:56.453528",
+  "events": [
+    {
+      "timestamp": "2026-02-28T15:19:38.894005",
+      "event": "post",
+      "file": "20260228_151825_linkedin_post.md",
+      "status": "success",
+      "details": {
+        "platform": "linkedin"
+      }
+    },
+    {
+      "timestamp": "2026-02-28T16:50:32.911832",
+      "event": "post",
+      "file": "20260228_164915_linkedin_post.md",
+      "status": "failed",
+      "details": {
+        "platform": "linkedin",
+        "error": "post attempt failed"
+      }
+    }
+  ]
+}

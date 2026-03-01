@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-01T16:17:55.138132",
+  "briefing_file": "C:\\Users\\laiba\\OneDrive\\Desktop\\Hackathons\\Hackathon 0\\Personal_AI_Employee_Hackathon\\Gold_Tier\\briefings\\2026-03-01_161755_CEO_Briefing.md",
+  "odoo_health": {
+    "status": "unreachable"
+  },
+  "transaction_count": 0,
+  "ops_state": {
+    "bronze_done": 96,
+    "silver_done": 13,
+    "silver_pending_approval": 0,
+    "social_done": 12,
+    "social_approved_queue": 0
+  }
+}
